@@ -1,0 +1,4 @@
+Перед запуском проекта необходимо запустить qualit-sandbox.jar
+Для запуска автотестов:
+1. Введите команду в MAVEN "mvn clean test"
+2. Введите команду в MAVEN "mvn allure:serve"
